@@ -1,0 +1,1 @@
+The dataset from the connect and prepare experiments are large and longitudinal. This presents a challenge when deciding on a schema for the database. The time of stroke and relative time between stroke and scan is necessary information.
